@@ -1,0 +1,12 @@
+.git
+.venv
+.uv-cache
+.uv-python
+__pycache__
+*.py[cod]
+.env
+.env.*
+!.env.example
+.DS_Store
+.ruff_cache
+docs
